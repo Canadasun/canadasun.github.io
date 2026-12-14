@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Idowu P. Ayeni · Cloud Security &amp; IAM Engineer</title>
+  <meta name="description" content="Selected work by Idowu P. Ayeni, a cloud security and IAM engineer in Calgary: supply-chain security, observability and SLOs, an App Store booking app, IoT telemetry on Azure and more.">
+  <meta property="og:title" content="Idowu P. Ayeni · Cloud Security &amp; IAM Engineer">
+  <meta property="og:description" content="Selected projects in cloud security, identity, DevSecOps and AI automation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b5cad'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='white' text-anchor='middle'%3EIA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="name" href="#main">Idowu P. Ayeni</a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="kicker">Calgary, Canada · Open to cloud security, IAM, DevSecOps and IT roles</p>
+      <h1 id="hero-title">Cloud Security &amp; IAM Engineer</h1>
+      <p class="lead">I build and secure software from code to cloud to production: identity automation, DevSecOps pipelines, cloud infrastructure on Azure, AWS and Google Cloud, and AI agents with human approval gates. Eleven years of building software, with the evidence below.</p>
+      <ul class="stats" aria-label="Highlights">
+        <li><b>11</b><span>years building software</span></li>
+        <li><b>~40%</b><span>less manual IAM work at a financial institution</span></li>
+        <li><b>4-week</b><span>authorized penetration test delivered</span></li>
+        <li><b>App Store</b><span>iOS app shipped as lead engineer</span></li>
+      </ul>
+      <p class="actions">
+        <a class="btn" href="https://www.linkedin.com/in/idowuayeni" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Canadasun" rel="noopener noreferrer">GitHub</a>
+      </p>
+    </section>
+
+    <section id="work" class="wrap" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+
+      <h3 class="group">Security &amp; identity</h3>
+      <div class="grid">
+        <article class="card">
+          <p class="tag">Supply-chain security · 2025 – present</p>
+          <h4>Scribe11</h4>
+          <p>A platform that gives each legacy system or device a digital “passport”: components, vulnerabilities, risks, owners, recovery runbooks and migration plans.</p>
+          <ul>
+            <li>SBOM engine with CycloneDX, PURL, live OSV.dev lookups and VEX; CBOM for post-quantum crypto detection</li>
+            <li>Tenant isolation with PostgreSQL Row-Level Security, proven by tests run under a non-superuser role</li>
+            <li>SAML/OIDC SSO, API keys, signed webhooks, CSRF protection and audit logging</li>
+            <li>CI gates: Gitleaks, govulncheck, npm audit and accessibility checks</li>
+          </ul>
+          <p class="stack">Go · PostgreSQL · Vue 3 · Docker</p>
+        </article>
+
+        <article class="card">
+          <p class="tag">Identity automation · Financial services</p>
+          <h4>Joiner-mover-leaver automation</h4>
+          <p>Integrated ServiceNow with the Okta API so access requests flow end to end without manual ticket handling.</p>
+          <ul>
+            <li>Cut manual effort on access workflows by about 40%</li>
+            <li>Infrastructure as code with Terraform on Google Cloud, deployed through GitHub Actions</li>
+          </ul>
+          <p class="stack">ServiceNow · Okta · Terraform · GitHub Actions</p>
+        </article>
+
+        <article class="card">
+          <p class="tag">Offensive security · Client engagement</p>
+          <h4>Authorized penetration test</h4>
+          <p>A four-week, signed-scope test of a client’s web application, APIs and iOS app.</p>
+          <ul>
+            <li>About 30 scoped scenarios across 10+ security areas</li>
+            <li>Severity-rated findings with evidence, remediation guidance and a retest</li>
+          </ul>
+          <p class="stack">Burp Suite · OWASP methodology</p>
+        </article>
+      </div>
+
+      <h3 class="group">Cloud, reliability &amp; DevOps</h3>
+      <div class="grid">
+        <article class="card">
+          <p class="tag">Observability &amp; SLOs · Azure AKS</p>
+          <h4>Guestbook Monitoring</h4>
+          <p>Production-style observability for a Kubernetes app, deployed with one <code>pulumi up</code> and rebuilt from empty in under 3 minutes.</p>
+          <ul>
+            <li>Availability (99.5%) and latency SLOs with multi-window, multi-burn-rate alerting</li>
+            <li>Alerts proven by promtool unit tests and a live outage drill: the page fired about 3 minutes after the outage and cleared on recovery</li>
+            <li>19-panel Grafana dashboard as code</li>
+          </ul>
+          <p class="stack">Kubernetes · Prometheus · Grafana · Pulumi</p>
+          <a class="link" href="https://github.com/Canadasun/guestbook-monitoring" rel="noopener noreferrer">Source on GitHub <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <p class="tag">IoT telemetry · Microsoft Azure · Team of five</p>
+          <h4>GreenOps Cloud Pulse</h4>
+          <p>Fleet and cold-chain tracking: simulated refrigerated trucks stream over MQTT to IoT Hub, and Azure Functions raise alerts within seconds. I owned the dispatcher dashboard, sign-in and user-facing deliverables.</p>
+          <ul>
+            <li>Microsoft and GitHub sign-in with short-lived signed sessions and role checks on every API change</li>
+            <li>275 automated tests on every pull request; live end-to-end check on Azure passed 17 of 17</li>
+            <li>Mosquitto with mutual TLS and topic ACLs; Terraform deployment</li>
+          </ul>
+          <p class="stack">Azure · Terraform · React · Python</p>
+          <a class="link" href="https://github.com/Canadasun/greenops-cloud-pulse" rel="noopener noreferrer">Source on GitHub <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <p class="tag">Simulation &amp; robotics · DevOps</p>
+          <h4>AeroDrop</h4>
+          <p>An end-to-end drone-delivery simulation: PX4 SITL and Gazebo, ROS 2, a FastAPI telemetry backend and a live operations map.</p>
+          <ul>
+            <li>Launch-readiness checks and recovery that never replays stale commands</li>
+            <li>Digest-pinned images, Terraform-managed lifecycle and Kubernetes manifests</li>
+            <li>CI with unit tests, Playwright and an axe accessibility audit (0 violations)</li>
+          </ul>
+          <p class="stack">ROS 2 · FastAPI · Docker · Terraform</p>
+          <a class="link" href="https://github.com/Canadasun/aerodrop" rel="noopener noreferrer">Source on GitHub <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <h3 class="group">Products &amp; AI</h3>
+      <div class="grid">
+        <article class="card">
+          <p class="tag">iOS · Payments · Lead engineer</p>
+          <h4>Waine Appointments</h4>
+          <p>Appointment booking for salons, clinics and service businesses, live on the App Store, with Tap to Pay on iPhone.</p>
+          <ul>
+            <li>Took the app from four App Review rejections to approval by fixing the root causes</li>
+            <li>Stripe Terminal payments, including Interac debit for Canadian cards</li>
+            <li>869 automated tests, a VoiceOver accessibility audit and a mobile penetration test</li>
+          </ul>
+          <p class="stack">React Native · Swift · Stripe · App Store Connect API</p>
+          <a class="link" href="https://apps.apple.com/ca/app/waine-appointments/id6774881206" rel="noopener noreferrer">View on the App Store <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <p class="tag">AI · Security domain</p>
+          <h4>Language model from scratch</h4>
+          <p>A decoder-only language model and tokenizer written from first principles in PyTorch, trained on IETF RFCs and NIST publications. Learning-scale by design, with honest evaluation.</p>
+          <ul>
+            <li>10.7M- and 31.8M-parameter models; the larger improved bits-per-byte from 2.15 to 1.78</li>
+            <li>170-task evaluation harness and a CI regression gate</li>
+            <li>Fail-closed sandboxing (bubblewrap and seccomp) for generated-code evaluation</li>
+          </ul>
+          <p class="stack">PyTorch · Python · GitHub Actions</p>
+        </article>
+
+        <article class="card">
+          <p class="tag">Public-interest tool · English &amp; French</p>
+          <h4>Credential Navigator</h4>
+          <p>Licensing roadmaps and transcript gap analyses for internationally trained engineers, nurses, pharmacists and IT professionals in Alberta.</p>
+          <ul>
+            <li>120+ automated tests and Playwright end-to-end checks with accessibility audits</li>
+            <li>Weekly job that monitors 64 regulator pages for changes</li>
+            <li>Privacy by design: documents are processed locally and never stored</li>
+          </ul>
+          <p class="stack">FastAPI · Next.js · PostgreSQL · OCR</p>
+          <a class="link" href="https://github.com/Canadasun/credential-navigator" rel="noopener noreferrer">Source on GitHub <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="wrap" aria-labelledby="exp-title">
+      <h2 id="exp-title">Experience</h2>
+      <ol class="timeline">
+        <li><b>Lead Engineer</b> · Emerald Software Solutions (freelance) <span>Jan 2026 – present</span></li>
+        <li><b>Cloud IAM / Cloud Automation Engineer (Co-op)</b> · ATB Financial <span>Jan 2026 – Apr 2026</span></li>
+        <li><b>Help Desk Technician</b> · Klick Health, 300+ users <span>Jul 2022 – Nov 2023</span></li>
+        <li><b>Software Developer</b> · University of Benin &amp; UBTH <span>2015 – 2022</span></li>
+      </ol>
+      <p class="certs">Certifications &amp; study: EC-Council Network Defense Essentials · Post-Diploma Certificate, Cybersecurity (with Distinction) · preparing for CEH</p>
+    </section>
+
+    <section id="contact" class="wrap contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s talk</h2>
+      <p>I’m looking for a team I can grow with long term. The best way to reach me is a message on LinkedIn.</p>
+      <p class="actions"><a class="btn" href="https://www.linkedin.com/in/idowuayeni" rel="noopener noreferrer">Message me on LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap foot"><p>© 2026 Idowu P. Ayeni · Calgary, Alberta</p></footer>
+</body>
+</html>
